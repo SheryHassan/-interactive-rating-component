@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Interactive rating component</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Rating state start -->
+    <main>
+      <section class="initialState">
+        <img src="images/icon-star.svg" alt="" />
+
+        <!------- RATING FORM--------->
+        <!-- Add rating here -->
+
+        <form>
+          <fieldset class="ratingNumbers">
+            <legend>How did we do?</legend>
+            <p>
+              Please let us know how we did with your support request. All
+              feedback is appreciated to help us improve our offering!
+            </p>
+
+            <input type="radio" id="number1" name="numbers" value="1" />
+            <label for="number1">1</label>
+
+            <input type="radio" id="number2" name="numbers" value="2" />
+
+            <label for="number2">2</label>
+            <input type="radio" id="number3" name="numbers" value="3" />
+
+            <label for="number3">3</label>
+            <input type="radio" id="number4" name="numbers" value="4" />
+            <label for="number4">4</label>
+            <input type="radio" id="number5" name="numbers" value="5" />
+            <label for="number5">5</label>
+          </fieldset>
+          <button type="submit">SUBMIT</button>
+        </form>
+      </section>
+      <!-- Rating state end -->
+
+      <!-- Thank you state start -->
+      <section class="thankYouState" hidden>
+        <img src="images/illustration-thank-you.svg" alt="" />
+        <p>You selected <span id="numberMessage"></span> out of 5</p>
+        <h1>Thank you!</h1>
+        <p>
+          Thank you! We appreciate you taking the time to give a rating. If you
+          ever need more support, don’t hesitate to get in touch!
+        </p>
+      </section>
+    </main>
+
+    <!-- Thank you state end -->
+
+    <footer class="attribution">
+      Challenge by
+
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by
+      <a
+        href="https://github.com/SheryHassan"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <img src="images/mark-github-16.svg" alt="GitHub" class="githubIcon" />
+        Shereen Hassan </a
+      >.
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
