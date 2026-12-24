@@ -13,6 +13,12 @@
     />
 
     <title>Frontend Mentor | Interactive rating component</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -28,25 +34,36 @@
           <fieldset class="ratingNumbers">
             <legend>How did we do?</legend>
             <p>
-              Please let us know how we did with your support request. All
-              feedback is appreciated to help us improve our offering!
+              Please let us know how we did with your support<br />
+              request. All feedback is appreciated to help us<br />
+              improve our offering!
             </p>
+            <div class="initialDiv">
+              <div>
+                <input type="radio" id="number1" name="numbers" value="1" />
+                <label for="number1">1</label>
+              </div>
+              <div>
+                <input type="radio" id="number2" name="numbers" value="2" />
 
-            <input type="radio" id="number1" name="numbers" value="1" />
-            <label for="number1">1</label>
+                <label for="number2">2</label>
+              </div>
+              <div>
+                <input type="radio" id="number3" name="numbers" value="3" />
 
-            <input type="radio" id="number2" name="numbers" value="2" />
-
-            <label for="number2">2</label>
-            <input type="radio" id="number3" name="numbers" value="3" />
-
-            <label for="number3">3</label>
-            <input type="radio" id="number4" name="numbers" value="4" />
-            <label for="number4">4</label>
-            <input type="radio" id="number5" name="numbers" value="5" />
-            <label for="number5">5</label>
+                <label for="number3">3</label>
+              </div>
+              <div>
+                <input type="radio" id="number4" name="numbers" value="4" />
+                <label for="number4">4</label>
+              </div>
+              <div>
+                <input type="radio" id="number5" name="numbers" value="5" />
+                <label for="number5">5</label>
+              </div>
+            </div>
           </fieldset>
-          <button type="submit">SUBMIT</button>
+          <button class="submitButton" type="submit">SUBMIT</button>
         </form>
       </section>
       <!-- Rating state end -->

@@ -1,6 +1,93 @@
+:root {
+  --color-orange: hsl(25, 97%, 53%);
+  --color-white: hsl(0, 100%, 100%);
+  --color-grey: hsl(217, 12%, 63%);
+  --color-heavy-grey: hsl(213, 19%, 18%);
+  --color-black-grey: hsl(216, 12%, 8%);
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-black-grey);
+  font-family: "Overpass", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  min-height: 100dvh;
+}
+.initialState {
+  background-color: var(--color-heavy-grey);
+  color: var(--color-white);
+  border-radius: 1.5rem;
+}
+.ratingNumbers {
+  border: none;
+}
+.ratingNumbers legend {
+  font-size: xx-large;
+  font-weight: 700;
+}
+.initialDiv {
+  display: flex;
+  justify-content: space-between;
+}
+.ratingNumbers p {
+  line-height: 1.9rem;
+  color: var(--color-grey);
+}
+.initialState img {
+  padding: 1rem;
+  margin: 0.5rem 0 0.5rem 0.5rem;
+  border-radius: 50%;
+  background-color: hsla(0, 0%, 100%, 0.1);
+}
+.submitButton {
+  margin: 1rem 1.5rem;
+  width: 90%;
+  height: 2.5rem;
+  border-radius: 1rem;
+  background-color: var(--color-orange);
+  font-weight: 700;
+  cursor: pointer;
+}
+.submitButton:hover {
+  background-color: var(--color-white);
+}
+input[type="radio"] {
+  -webkit-appearance: none; /* Safari/older browsers */
+  appearance: none;
+  margin: 0.5rem; /* Optional: removes default browser spacing */
+}
+
+.ratingNumbers label {
+  display: flex;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background-color: hsla(0, 0%, 100%, 0.1);
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.ratingNumbers label:hover {
+  background-color: var(--color-white);
+  color: var(--color-black-grey);
+}
+.ratingNumbers input:checked + label {
+  background-color: var(--color-orange);
+}
 .attribution {
   font-size: 0.6875rem;
   text-align: center;
+  color: var(--color-grey);
 }
 .attribution a {
   color: hsl(228, 45%, 44%);
