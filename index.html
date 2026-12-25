@@ -30,7 +30,7 @@
         <!------- RATING FORM--------->
         <!-- Add rating here -->
 
-        <form>
+        <form class="form">
           <fieldset class="ratingNumbers">
             <legend>How did we do?</legend>
             <p>
@@ -71,11 +71,13 @@
       <!-- Thank you state start -->
       <section class="thankYouState" hidden>
         <img src="images/illustration-thank-you.svg" alt="" />
-        <p>You selected <span id="numberMessage"></span> out of 5</p>
+        <p id="selected">
+          You selected <span id="numberMessage"></span> out of 5
+        </p>
         <h1>Thank you!</h1>
         <p>
-          Thank you! We appreciate you taking the time to give a rating. If you
-          ever need more support, don’t hesitate to get in touch!
+          Thank you! We appreciate you taking the time to give a rating.<br />
+          If you ever need more support, don’t hesitate to <br />get in touch!
         </p>
       </section>
     </main>
