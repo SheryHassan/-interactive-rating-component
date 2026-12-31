@@ -23,17 +23,7 @@ body {
   font-weight: 400;
   min-height: 100dvh;
 }
-.ratingNumbers legend {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
+
 .initialState h1 {
   font-size: xx-large;
   font-weight: 700;
@@ -43,7 +33,7 @@ body {
   color: var(--color-white);
   border-radius: 1.5rem;
   width: 25rem;
-  padding-left: 1rem;
+  padding-inline-start: 1rem;
 }
 .ratingNumbers {
   border: none;
@@ -67,7 +57,6 @@ input[type="radio"] {
   appearance: none;
   margin: 0.5rem; /* Optional: removes default browser spacing */
 }
-
 .ratingNumbers label {
   display: flex;
   width: 3rem;
@@ -88,6 +77,19 @@ input[type="radio"] {
 input:focus-visible + label {
   outline: 0.15rem solid #9da9bd;
 }
+
+.ratingNumbers legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .submitButton {
   margin: 1rem 1.5rem;
   width: 90%;
