@@ -119,13 +119,13 @@ input:focus-visible + label {
   padding: 0.5rem;
 }
 
-#selected {
+.selected {
   display: inline-block;
   border-radius: 1.5rem;
   color: var(--color-orange);
   background-color: hsla(0, 0%, 100%, 0.1);
   padding: 0.5rem 1rem;
-  margin-bottom: 1rem;
+  margin-block-end: 1rem;
 }
 
 .thankYouState h1 {
