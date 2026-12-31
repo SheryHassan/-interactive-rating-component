@@ -23,17 +23,30 @@ body {
   font-weight: 400;
   min-height: 100dvh;
 }
+.ratingNumbers legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.initialState h1 {
+  font-size: xx-large;
+  font-weight: 700;
+}
 .initialState {
   background-color: var(--color-heavy-grey);
   color: var(--color-white);
   border-radius: 1.5rem;
+  width: 25rem;
+  padding-left: 1rem;
 }
 .ratingNumbers {
   border: none;
-}
-.ratingNumbers legend {
-  font-size: xx-large;
-  font-weight: 700;
 }
 .initialDiv {
   display: flex;
@@ -120,11 +133,6 @@ input:focus-visible + label {
   color: var(--color-white);
 }
 
-.attribution {
-  font-size: 0.6875rem;
-  text-align: center;
-  color: var(--color-grey);
-}
 .attribution {
   font-size: 0.6875rem;
   text-align: center;
