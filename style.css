@@ -72,7 +72,9 @@ input[type="radio"] {
 .ratingNumbers input:checked + label {
   background-color: var(--color-orange);
 }
-
+input:focus-visible + label {
+  outline: 0.15rem solid #9da9bd;
+}
 .submitButton {
   margin: 1rem 1.5rem;
   width: 90%;
@@ -85,30 +87,6 @@ input[type="radio"] {
 .submitButton:hover {
   background-color: var(--color-white);
 }
-/*.thankYouState {
-  background-color: var(--color-heavy-grey);
-  border-radius: 1.5rem;
-}
-.thankYouState img {
-  padding-left: 7rem;
-  padding-top: 1rem;
-}
-.thankYouState p {
-  line-height: 1.8;
-  color: var(--color-grey);
-  padding: 0.5rem;
-}
-#selected {
-  border-radius: 1.5rem;
-  color: var(--color-orange);
-  background-color: hsla(0, 0%, 100%, 0.1);
-  padding-left: 7rem;
-}
-.thankYouState h1 {
-  padding-top: 1.5rem;
-  color: var(--color-white);
-  padding-left: 6rem;
-}*/
 
 .thankYouState {
   background-color: var(--color-heavy-grey);
